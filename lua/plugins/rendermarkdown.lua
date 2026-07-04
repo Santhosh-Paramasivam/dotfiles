@@ -2,9 +2,21 @@ return {
     'MeanderingProgrammer/render-markdown.nvim',
     dependencies = {
         'nvim-treesitter/nvim-treesitter',
-        'nvim-mini/mini.nvim',
+        'nvim-mini/mini.nvim', -- if you use the mini.nvim suite
     },
+    -- dependencies = { 'nvim-treesitter/nvim-treesitter', 'nvim-mini/mini.icons' },
+    -- dependencies = { 'nvim-treesitter/nvim-treesitter', 'nvim-tree/nvim-web-devicons' },
+
+    ---@module 'render-markdown'
+    ---@type render.md.UserConfig
+    -- completions = {
+    --     lsp = {
+    --         enabled = true,
+    --     },
+    -- },
     opts = {
+        -- anti_conceal = { enabled = false },
+
         render_modes = true,
 
         bullet = {
@@ -23,16 +35,14 @@ return {
             scope_priority = nil,
         },
 
-        heading = { 
-            enabled = false
-        }
+        heading = { enable = false },
 
         checkbox = {
             enabled = true,
             render_modes = false,
             bullet = false,
             left_pad = 0,
-            right_pad = 0,
+            right_pad = 1,
             unchecked = {
                 icon = '󰄱',
                 highlight = 'RenderMarkdownUnchecked',
@@ -65,6 +75,6 @@ return {
             },
             scope_priority = nil,
         },
-    },
+},
 }
 
