@@ -35,7 +35,7 @@ return {
             scope_priority = nil,
         },
 
-        heading = { enable = false },
+        heading = { enabled = false },
 
         checkbox = {
             enabled = true,
