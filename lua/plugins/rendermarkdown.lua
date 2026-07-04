@@ -2,7 +2,7 @@ return {
     'MeanderingProgrammer/render-markdown.nvim',
     dependencies = {
         'nvim-treesitter/nvim-treesitter',
-        'nvim-mini/mini.nvim', -- if you use the mini.nvim suite
+        'nvim-mini/mini.nvim',
     },
     opts = {
         render_modes = true,
@@ -22,12 +22,17 @@ return {
             scope_highlight = {},
             scope_priority = nil,
         },
+
+        heading = { 
+            enabled = false
+        }
+
         checkbox = {
             enabled = true,
-            render_modes = true,
+            render_modes = false,
             bullet = false,
             left_pad = 0,
-            right_pad = 1,
+            right_pad = 0,
             unchecked = {
                 icon = '󰄱',
                 highlight = 'RenderMarkdownUnchecked',
@@ -60,17 +65,6 @@ return {
             },
             scope_priority = nil,
         },
-},
-    config = function(_, opts)
-        require("render-markdown").setup(opts)
-
-        vim.api.nvim_set_hl(0, "RenderMarkdownUnchecked", {
-            fg = "#B48EAD",
-        })
-
-        vim.api.nvim_set_hl(0, "RenderMarkdownChecked", {
-            fg = "#A3BE8C",
-        })
-    end,
+    },
 }
 
