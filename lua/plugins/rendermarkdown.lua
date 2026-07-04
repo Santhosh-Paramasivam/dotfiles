@@ -57,19 +57,19 @@ return {
                 current = { 
                     raw = '[>]', 
                     rendered = '󰥔', 
-                    highlight = 'RenderMarkdownTodo', 
+                    highlight = 'RenderMarkdownCurrent', 
                     scope_highlight = nil
                 },
                 emergency = { 
                     raw = '[!]', 
                     rendered = '󰀨', 
-                    highlight = 'RenderMarkdownTodo', 
+                    highlight = 'RenderMarkdownEmergency', 
                     scope_highlight = nil
                 },
                 dropped = { 
                     raw = '[~]', 
                     rendered = '', 
-                    highlight = 'RenderMarkdownTodo', 
+                    highlight = 'RenderMarkdownDropped', 
                     scope_highlight = nil
                 },
             },
