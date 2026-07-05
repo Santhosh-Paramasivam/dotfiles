@@ -8,6 +8,7 @@ return {
     -- dependencies = { 'nvim-treesitter/nvim-treesitter', 'nvim-tree/nvim-web-devicons' },
 
     ---@module 'render-markdown'
+---@diagnostic disable-next-line: undefined-doc-name
     ---@type render.md.UserConfig
     -- completions = {
     --     lsp = {
