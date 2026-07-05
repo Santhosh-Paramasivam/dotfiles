@@ -13,7 +13,7 @@ return {
 			}
 		end,
 		integrations = {
-            lualine = true
+            bufferline = true
 		},
 	},
 }
