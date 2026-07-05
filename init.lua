@@ -11,7 +11,7 @@ o.smartindent = true
 o.conceallevel = 2
 
 require("config.lazy")
-vim.cmd[[colorscheme nord]]
+vim.cmd[[colorscheme catppuccin]]
 require("custom.highlight-groups").set_highlight_groups()
 require("custom.markdown-highlight-groups").render_markdown_highlight_groups()
 require("colorizer").setup()
@@ -22,5 +22,10 @@ vim.keymap.set('n', '<leader>fg', builtin.live_grep, { desc = 'Telescope live gr
 vim.keymap.set('n', '<leader>fb', builtin.buffers, { desc = 'Telescope buffers' })
 vim.keymap.set('n', '<leader>fh', builtin.help_tags, { desc = 'Telescope help tags' })
 vim.keymap.set('n', '<leader>n', ':Neotree filesystem reveal left toggle<CR>')
+
+vim.keymap.set('n', '<leader>tn', ':tabnew<CR>')
+vim.keymap.set('n', '<leader>td', ':tabclose')
+vim.keymap.set('n', '<leader>tt', ':tabnew<CR>:term<CR>')
+vim.keymap.set('t', '<C-N>', '<C-\\><C-n>')
 
 require('nvim-treesitter').install {'lua', 'markdown', 'markdown_inline'}
