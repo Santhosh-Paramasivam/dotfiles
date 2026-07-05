@@ -1,5 +1,4 @@
 o = vim.o
-
 o.number = true
 o.relativenumber = true
 o.clipboard = "unnamedplus"
@@ -12,8 +11,6 @@ o.conceallevel = 2
 
 require("config.lazy")
 vim.cmd[[colorscheme catppuccin]]
-require("custom.highlight-groups").set_highlight_groups()
-require("custom.markdown-highlight-groups").render_markdown_highlight_groups()
 require("colorizer").setup()
 
 local builtin = require('telescope.builtin')
