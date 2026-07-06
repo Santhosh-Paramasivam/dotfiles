@@ -11,7 +11,7 @@ o.conceallevel = 2
 
 require("config.lazy")
 vim.cmd[[colorscheme catppuccin]]
-require("colorizer").setup()
+-- require("colorizer").setup()
 require("bufferline").setup({})
 
 local builtin = require('telescope.builtin')
