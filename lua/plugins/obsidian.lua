@@ -23,11 +23,11 @@ return {
     workspaces = {
       {
         name = "personal",
-        path = workspaces['PERSONAL_WORKSPACE']
+        path = workspaces.PERSONAL_WORKSPACE
       },
       {
         name = "study-notes",
-        path = workspaces['STUDY_WORKSPACE']
+        path = workspaces.STUDY_WORKSPACE
       },
     },
     ui = {
