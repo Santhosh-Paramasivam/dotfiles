@@ -1,3 +1,5 @@
+local workspaces = require('workspaces')
+
 return {
   "epwalsh/obsidian.nvim",
   version = "*",  -- recommended, use latest release instead of latest commit
@@ -18,15 +20,11 @@ return {
     workspaces = {
       {
         name = "personal",
-        path = "~/syncthing/arch/personal-notes",
+        path = workspaces['PERSONAL_WORKSPACE']
       },
       {
         name = "study-notes",
-        path = "~/syncthing/arch/notes",
-      },
-      {
-        name = "remote-notes",
-        path = "/home/strawberry/.remote-notes/remote-notes",
+        path = workspaces['STUDY_WORKSPACE']
       },
     },
     ui = {
