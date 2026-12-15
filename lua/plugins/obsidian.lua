@@ -15,6 +15,9 @@ return {
     "nvim-lua/plenary.nvim",
   },
   opts = {
+    templates = {
+        folder = "~/syncthing/arch/personal-notes/templates"
+    },
     workspaces = {
       {
         name = "personal",
