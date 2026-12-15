@@ -45,33 +45,33 @@ return {
             left_pad = 0,
             right_pad = 1,
             unchecked = {
-                -- icon = '☐',
-                icon = '[ ]',
+                icon = '☐',
+                -- icon = '[ ]',
                 highlight = 'RenderMarkdownUnchecked',
                 scope_highlight = nil,
             },
             checked = {
-                -- icon = '',
-                icon = '[x]',
+                icon = '',
+                -- icon = '[x]',
                 highlight = 'RenderMarkdownChecked',
                 scope_highlight = nil,
             },
             custom = {
                 current = { 
                     raw = '[>]', 
-                    rendered = '[>]', 
+                    rendered = '󰥔',     
                     highlight = 'RenderMarkdownCurrent', 
                     scope_highlight = nil
                 },
                 emergency = { 
                     raw = '[!]', 
-                    rendered = '[!]', 
+                    rendered = '󰀨', 
                     highlight = 'RenderMarkdownEmergency', 
                     scope_highlight = nil
                 },
                 dropped = { 
                     raw = '[~]', 
-                    rendered = '[~]', 
+                    rendered = '', 
                     highlight = 'RenderMarkdownDropped', 
                     scope_highlight = nil
                 },

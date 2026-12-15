@@ -8,6 +8,7 @@ return {
 		custom_highlights = function(colors)
 			return {
 				["RenderMarkdownEmergency"] = { fg = colors.red },
+				["RenderMarkdownBullet"] = { fg = colors.white },
 				["RenderMarkdownCurrent"] = { fg = colors.mauve },
 				["RenderMarkdownDropped"] = { fg = colors.teal },
 				["@markup.heading.1.markdown"] = { bold = true, fg = colors.red },
