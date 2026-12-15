@@ -45,7 +45,7 @@ return {
             left_pad = 0,
             right_pad = 1,
             unchecked = {
-                icon = '☐',
+                icon = '󰄱',
                 -- icon = '[ ]',
                 highlight = 'RenderMarkdownUnchecked',
                 scope_highlight = nil,
