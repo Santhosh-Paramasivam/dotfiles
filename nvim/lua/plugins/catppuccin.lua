@@ -17,6 +17,8 @@ return {
 				["@markup.heading.4.markdown"] = { bold = true, fg = colors.green },
 				["@markup.heading.5.markdown"] = { bold = true, fg = colors.sapphire },
 				["@markup.heading.6.markdown"] = { bold = true, fg = colors.lavender },
+
+                ["@lsp.type.variable"] = { fg = colors.lavender }
 			}
 		end,
 		integrations = {

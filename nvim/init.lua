@@ -11,7 +11,7 @@ o.conceallevel = 2
 
 require("config.lazy")
 vim.cmd[[colorscheme catppuccin]]
--- require("bufferline").setup({})
+require("bufferline").setup({})
 require("colorizer").setup()
 
 local builtin = require('telescope.builtin')
@@ -31,7 +31,7 @@ vim.keymap.set('n', '<leader>bd', ':bdelete<CR>')
 vim.keymap.set('n', '<leader>tn', ':tabnew<CR>')
 vim.keymap.set('n', '<leader>td', ':tabclose')
 vim.keymap.set('n', '<leader>tt', ':tabnew<CR>:term<CR>')
-vim.keymap.set('t', '<C-N>', '<C-\\><C-n>')
+vim.keymap.set('t', '<C-B>', '<C-\\><C-n>')
 
 
 require('nvim-treesitter').install {'lua', 'markdown', 'markdown_inline'}
