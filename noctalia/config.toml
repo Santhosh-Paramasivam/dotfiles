@@ -30,7 +30,7 @@ thickness = 35
     border = ""
     fill = "on_secondary"
     id = "g1"
-    members = [ "spacer_2","temp", "sysmon_3", "sysmon_5", "media", "spacer_1", "tray", "notifications", "network", "volume" ]
+    members = [ "spacer_2","temp", "sysmon_3", "sysmon_5", "network", "volume", "media", "spacer_1", "tray", "notifications",  "battery", "spacer_2"]
     opacity = 20
     padding = 6.0
 
@@ -163,7 +163,6 @@ capsule_fill = "on_secondary"
 
 [widget.volume]
 show_label = false
-color = "secondary"
 
 [widget.workspaces]
 active_pill_size = 1.8
@@ -172,3 +171,8 @@ capsule = true
 capsule_fill = "on_primary"
 inactive_pill_size = 1.4
 pill_scale = 1.4
+
+[widget.battery]
+show_label = true
+show_glyph = false
+color = "primary"
