@@ -1,2 +1,11 @@
 [accessibility]
 ui_scale = 1.0
+
+[bar.default]
+scale = 1.1
+
+[widget.workspaces]
+active_pill_size = 1.8
+inactive_pill_size = 1.4
+pill_scale = 1.4
+

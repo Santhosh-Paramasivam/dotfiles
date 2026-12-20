@@ -14,7 +14,6 @@ radius_bottom_left = 0
 radius_bottom_right = 0
 radius_top_left = 0
 radius_top_right = 0
-scale = 1.10
 font_scale = 0.9
 center = [ "group:g2" ]
 thickness = 35
@@ -167,12 +166,9 @@ capsule_fill = "on_secondary"
 show_label = false
 
 [widget.workspaces]
-active_pill_size = 1.8
 style = "regular"
 capsule = true
 capsule_fill = "on_primary"
-inactive_pill_size = 1.4
-pill_scale = 1.4
 
 [widget.battery]
 show_label = true
