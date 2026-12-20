@@ -1,6 +1,7 @@
 [include]
 autoload = false
-files = ["profiles/joy.toml"]
+files = ["profiles/will.toml"]
+
 
 [bar.default]
 start = [ "workspaces", "spacer_1" ]
