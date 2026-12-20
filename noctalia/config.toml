@@ -1,6 +1,6 @@
 [include]
 autoload = false
-files = ["profiles/will.toml"]
+files = ["profiles/joy.toml"]
 
 
 [bar.default]
@@ -31,7 +31,7 @@ thickness = 35
     border = ""
     fill = "on_secondary"
     id = "g1"
-    members = [ "spacer_2","temp", "sysmon_3", "sysmon_5", "network", "volume", "media", "spacer_1", "tray", "notifications",  "battery", "spacer_2"]
+    members = [ "spacer_2","temp", "sysmon_3", "sysmon_5", "network", "volume", "media", "tray", "notifications",  "battery", "spacer_2"]
     opacity = 20
     padding = 6.0
 
@@ -128,6 +128,7 @@ color = "error"
 
 [widget.spacer_1]
 type = "spacer"
+length = 8
 
 [widget.spacer_2]
 type = "spacer"
