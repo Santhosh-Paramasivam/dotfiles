@@ -1,5 +1,6 @@
-[accessibility]
-ui_scale = 1.0
+[include]
+autoload = false
+files = ["profiles/joy.toml"]
 
 [bar.default]
 start = [ "workspaces", "spacer_1" ]
