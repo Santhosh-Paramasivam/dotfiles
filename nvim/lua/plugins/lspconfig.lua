@@ -2,7 +2,7 @@ return {
 	{
 		"mason-org/mason-lspconfig.nvim",
 		opts = {
-			ensure_installed = { "lua_ls" },
+			-- ensure_installed = { "lua_ls" },
 		},
 		dependencies = {
 			{ "mason-org/mason.nvim", opts = {} },
@@ -11,17 +11,21 @@ return {
 				config = function()
                     local capabilities = require('cmp_nvim_lsp').default_capabilities()
 
-                    vim.lsp.enable("pylsp")
+                    -- vim.lsp.enable("pylsp")
 
-                    vim.lsp.config('pylsp', {
-                        capabilities = capabilities
-                    })
-
+                    -- vim.lsp.config('pylsp', {
+                    --     capabilities = capabilities
+                    -- })
+-- require('lspconfig').basedpyright.setup {
+--       capabilities = capabilities,
+--     }
 					vim.lsp.enable("lua_ls")
+					-- vim.lsp.enable("p")
+					--                vim.lsp.config("basedpyright", { capabilities = capabilities})
 					vim.keymap.set("n", "K", vim.lsp.buf.hover, {})
 					vim.keymap.set("n", "gd", vim.lsp.buf.definition, {})
 					vim.keymap.set({ "n", "v" }, "<leader>ca", vim.lsp.buf.code_action, {})
-					-- vim.keymap.set({ "n", "v" }, "<leader>cp", vim.lsp.completion.get, {})
+					vim.keymap.set({ "n", "v" }, "<leader>cp", vim.lsp.completion.get, {})
 					vim.keymap.set({ "n", "v" }, "<leader>od", vim.diagnostic.open_float, {})
 				end,
 			},
