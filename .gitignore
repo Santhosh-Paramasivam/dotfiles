@@ -1,0 +1,9 @@
+*
+!.gitignore
+!nvim/
+!nvim/**
+!noctalia/
+!noctalia/**
+!hypr/
+!hypr/**
+hypr/noctalia.lua

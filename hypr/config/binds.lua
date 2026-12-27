@@ -12,24 +12,32 @@ end
 ---------------------------
 ---- WINDOW MANAGEMENT ----
 ---------------------------
----
+hl.bind(mainMod .. " + SHIFT + 1", hl.dsp.window.move({workspace = 1}))
+hl.bind(mainMod .. " + SHIFT + 2", hl.dsp.window.move({workspace = 2}))
+hl.bind(mainMod .. " + SHIFT + 3", hl.dsp.window.move({workspace = 3}))
+hl.bind(mainMod .. " + SHIFT + 4", hl.dsp.window.move({workspace = 4}))
+hl.bind(mainMod .. " + SHIFT + 5", hl.dsp.window.move({workspace = 5}))
+hl.bind(mainMod .. " + SHIFT + 6", hl.dsp.window.move({workspace = 6}))
+hl.bind(mainMod .. " + SHIFT + 7", hl.dsp.window.move({workspace = 7}))
+hl.bind(mainMod .. " + SHIFT + 8", hl.dsp.window.move({workspace = 8}))
+hl.bind(mainMod .. " + SHIFT + 9", hl.dsp.window.move({workspace = 9}))
+hl.bind(mainMod .. " + SHIFT + 0", hl.dsp.window.move({workspace = 0}))
 
-hl.bind(mainMod .. " + SHIFT + 1",      hl.dsp.window.move({workspace = 1}))
-hl.bind(mainMod .. " + SHIFT + 2",      hl.dsp.window.move({workspace = 2}))
-hl.bind(mainMod .. " + SHIFT + 3",      hl.dsp.window.move({workspace = 3}))
-hl.bind(mainMod .. " + SHIFT + 4",      hl.dsp.window.move({workspace = 4}))
-hl.bind(mainMod .. " + SHIFT + 5",      hl.dsp.window.move({workspace = 5}))
-
-hl.bind(mainMod .. " + 1",      hl.dsp.focus({workspace = 1}))
-hl.bind(mainMod .. " + 2",      hl.dsp.focus({workspace = 2}))
-hl.bind(mainMod .. " + 3",      hl.dsp.focus({workspace = 3}))
-hl.bind(mainMod .. " + 4",      hl.dsp.focus({workspace = 4}))
-hl.bind(mainMod .. " + 5",      hl.dsp.focus({workspace = 5}))
+hl.bind(mainMod .. " + 1", hl.dsp.focus({workspace = 1}))
+hl.bind(mainMod .. " + 2", hl.dsp.focus({workspace = 2}))
+hl.bind(mainMod .. " + 3", hl.dsp.focus({workspace = 3}))
+hl.bind(mainMod .. " + 4", hl.dsp.focus({workspace = 4}))
+hl.bind(mainMod .. " + 5", hl.dsp.focus({workspace = 5}))
+hl.bind(mainMod .. " + 6", hl.dsp.focus({workspace = 6}))
+hl.bind(mainMod .. " + 7", hl.dsp.focus({workspace = 7}))
+hl.bind(mainMod .. " + 8", hl.dsp.focus({workspace = 8}))
+hl.bind(mainMod .. " + 9", hl.dsp.focus({workspace = 9}))
+hl.bind(mainMod .. " + 0", hl.dsp.focus({workspace = 0}))
 
 -- Window manipulation
 hl.bind(mainMod .. " + Escape",      hl.dsp.exec_cmd("hyprctl kill"))
 hl.bind(mainMod .. " + Q",           hl.dsp.window.close())
-hl.bind(mainMod .. " + ALT + Space", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(mainMod .. " + T", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + D",           hl.dsp.window.fullscreen({ mode = 1 }))
 hl.bind(mainMod .. " + F",           hl.dsp.window.fullscreen())
 hl.bind(mainMod .. " + J",           hl.dsp.layout("togglesplit"))
@@ -93,18 +101,19 @@ hl.bind(mainMod .. " + code:86", function() zoomfunction(0.3) end, { repeating =
 ------------------
 
 hl.bind(mainMod .. " + L",     hl.dsp.exec_cmd(launchPrefix .. TERMINAL))
-hl.bind(mainMod .. " + E",          hl.dsp.exec_cmd(launchPrefix .. FILE_MANAGER))
-hl.bind(mainMod .. " + T",          hl.dsp.exec_cmd(launchPrefix .. EDITOR))
-hl.bind(mainMod .. " + C",          hl.dsp.exec_cmd(launchPrefix .. CALCULATOR))
-hl.bind("XF86Calculator",           hl.dsp.exec_cmd(launchPrefix .. CALCULATOR))
-hl.bind(mainMod .. " + W",          hl.dsp.exec_cmd(launchPrefix .. BROWSER))
-hl.bind("CONTROL + SHIFT + Escape", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " -e btop"))
+-- hl.bind(mainMod .. " + D",          hl.dsp.exec_cmd(launchPrefix .. FILE_MANAGER))
+-- hl.bind(mainMod .. " + T",          hl.dsp.exec_cmd(launchPrefix .. EDITOR))
+-- hl.bind(mainMod .. " + C",          hl.dsp.exec_cmd(launchPrefix .. CALCULATOR))
+-- hl.bind("XF86Calculator",           hl.dsp.exec_cmd(launchPrefix .. CALCULATOR))
+-- hl.bind(mainMod .. " + W",          hl.dsp.exec_cmd(launchPrefix .. BROWSER))
+-- hl.bind("CONTROL + SHIFT + Escape", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " -e btop"))
 hl.bind(mainMod .. " + Z",          hl.dsp.exec_cmd(noctCall .. "settings-toggle"))
 hl.bind(mainMod .. " + X",          hl.dsp.exec_cmd(noctCall .. "panel-toggle control-center"))
 hl.bind(mainMod .. " + Space",      hl.dsp.exec_cmd(noctCall .. "panel-toggle launcher"))
 hl.bind(mainMod .. " + period",     hl.dsp.exec_cmd(noctCall .. "panel-toggle launcher /emo"))
 -- hl.bind(mainMod .. " + L",          hl.dsp.exec_cmd(noctCall .. "session lock"))
-hl.bind(mainMod .. " + ALT + C",    hl.dsp.exec_cmd(noctCall .. "panel-toggle session"))
+hl.bind("CONTROL + L",    hl.dsp.exec_cmd(noctCall .. "panel-toggle session"))
+hl.bind("CONTROL + M",    hl.dsp.exec_cmd(noctCall .. "panel-toggle lucasquiro/musicpc-nocplug:queue"))
 
 ---------------------------
 ---- HARDWARE CONTROLS ----
@@ -148,11 +157,6 @@ hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(noctCall .. "panel-toggle control-cen
 ---- WORKSPACES & MONITORS ----
 -------------------------------
 
--- Focus on monitors
-hl.bind(mainMod .. " + " .. digitCode(1), hl.dsp.focus({ monitor = MONITOR1 }))
-hl.bind(mainMod .. " + " .. digitCode(2), hl.dsp.focus({ monitor = MONITOR2 }))
-hl.bind(mainMod .. " + " .. digitCode(3), hl.dsp.focus({ monitor = MONITOR3 }))
-
 -- Focus on workspace number
 -- Absolute
 for i = 1, NUM_WPM do
@@ -171,10 +175,10 @@ hl.bind(mainMod .. " + CONTROL + Left",        hl.dsp.focus({ workspace = "m-1" 
 hl.bind(mainMod .. " + CONTROL + Down",        hl.dsp.focus({ workspace = "emptym" }))
 
 -- Scroll through existing workspaces & monitors
-hl.bind(mainMod .. " + mouse_down",           hl.dsp.focus({ workspace = "m-1" }))
-hl.bind(mainMod .. " + mouse_up",             hl.dsp.focus({ workspace = "m+1" }))
-hl.bind(mainMod .. " + CONTROL + mouse_up",   hl.dsp.focus({ workspace = "m-1" }))
-hl.bind(mainMod .. " + CONTROL + mouse_down", hl.dsp.focus({ workspace = "m+1" }))
+-- hl.bind(mainMod .. " + mouse_down",           hl.dsp.focus({ workspace = "m-1" }))
+-- hl.bind(mainMod .. " + mouse_up",             hl.dsp.focus({ workspace = "m+1" }))
+-- hl.bind(mainMod .. " + CONTROL + mouse_up",   hl.dsp.focus({ workspace = "m-1" }))
+-- hl.bind(mainMod .. " + CONTROL + mouse_down", hl.dsp.focus({ workspace = "m+1" }))
 
 -- Special workspace (scratchpad)
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special" }))
